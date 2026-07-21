@@ -68,7 +68,7 @@ export const localProjects: LocalProject[] = [
     title: "Velora Monitor — Marketplace Automation Assistant",
     shortTitle: "Velora Monitor",
     shortDescription:
-      "A desktop assistant that monitors marketplace requests, applies configurable pricing and reply rules, and helps sellers manage repetitive workflows through one dashboard.",
+      "A desktop automation assistant that monitors marketplace requests, applies configurable pricing and reply rules, and helps sellers manage repetitive workflows from one controlled dashboard.",
     technologies: ["Laravel", "React", "PostgreSQL", "Python", "Docker"],
     status: "Active development",
     featured: true,
@@ -144,7 +144,7 @@ I also learned that an automation tool is only useful when its failures are clea
     title: "Velora — Product Website and Launch Experience",
     shortTitle: "Velora Website",
     shortDescription:
-      "A product landing page that explains Velora's automation features, presents its pricing and guides interested users toward the free trial and Discord community.",
+      "A responsive product website created to explain Velora's automation platform, present its features clearly, support its launch, and guide marketplace sellers toward trying the software.",
     technologies: ["HTML", "CSS", "JavaScript"],
     status: "Live",
     displayOrder: 2,
@@ -197,7 +197,7 @@ I also learned that an automation tool is only useful when its failures are clea
     title: "TerraMind AI - Crop Recommendation Prototype",
     shortTitle: "TerraMind AI",
     shortDescription:
-      "An academic full-stack crop-recommendation prototype combining a React and TypeScript interface with a Python FastAPI backend. The backend uses scikit-learn to compare submitted soil and climate values against crop records and return the three nearest suggestions.",
+      "A full-stack crop recommendation application that processes soil and climate values through a FastAPI recommendation engine and returns three ranked crop suggestions based on similarity to historical agricultural data.",
     technologies: ["React", "TypeScript", "Vite", "Python", "FastAPI", "Pydantic", "scikit-learn", "pandas", "Tailwind CSS"],
     displayOrder: 3,
     projectNumber: 3,
@@ -248,7 +248,7 @@ I also learned that an automation tool is only useful when its failures are clea
     title: "Intelligent Parking Management System",
     shortTitle: "Intelligent Parking",
     shortDescription:
-      "A Java and Spring Boot management system for parking spaces, vehicles, reservations, active sessions, invoices and entry and exit history.",
+      "A Java and Spring Boot management system that centralizes parking spaces, reservations, vehicles and operational activity to make availability tracking and daily administration clearer and more reliable.",
     technologies: ["Java 17", "Spring Boot", "Thymeleaf", "JDBC", "SQL Server", "Maven"],
     displayOrder: 4,
     projectNumber: 4,
@@ -304,7 +304,7 @@ I also learned that an automation tool is only useful when its failures are clea
     title: "Automated and Scalable Cloud Infrastructure",
     shortTitle: "Cloud Infrastructure",
     shortDescription:
-      "A cloud deployment project that uses AWS, Docker and Ansible to deploy a Laravel application through a more consistent and repeatable process.",
+      "An automated AWS deployment environment that uses Ansible, Docker, Nginx and supporting cloud services to provision a reproducible, secure and scalable application infrastructure.",
     technologies: ["AWS", "Docker", "Ansible", "Nginx", "Laravel", "MySQL"],
     displayOrder: 5,
     projectNumber: 5,
@@ -378,7 +378,7 @@ I also learned why repeatable configuration and clear documentation are importan
     title: "LumaGear — Photography Equipment Store",
     shortTitle: "LumaGear",
     shortDescription:
-      "An e-commerce concept for cameras, lenses, lighting, audio and creator equipment, designed around clear product discovery and presentation.",
+      "A photography-equipment storefront designed around a clear product catalogue, shopping flow and modern e-commerce experience, with the wider purchasing workflow still under active development.",
     technologies: ["Laravel", "React", "Stripe"],
     status: "In development",
     displayOrder: 6,
